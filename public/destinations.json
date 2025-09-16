@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Playa del Carmen",
+    "type": "playa",
+    "country": "México",
+    "description": "Un paraíso caribeño con aguas turquesa y vibrante vida nocturna.",
+    "imageUrl": "playadelcarmen.png",
+    "timezone": "America/Cancun"
+  },
+  {
+    "name": "Copacabana",
+    "type": "playa",
+    "country": "Brasil",
+    "description": "Famosa playa de arena blanca en Río de Janeiro, ideal para relajarse y disfrutar del sol.",
+    "imageUrl": "copacabana.png",
+    "timezone": "America/Sao_Paulo"
+  },
+  {
+    "name": "Bondi Beach",
+    "type": "playa",
+    "country": "Australia",
+    "description": "Icónica playa de Sydney conocida por su surf y ambiente relajado.",
+    "imageUrl": "australia.png",
+    "timezone": "Australia/Sydney"
+  },
+  {
+    "name": "Templo Sensoji",
+    "type": "templo",
+    "country": "Japón",
+    "description": "El templo budista más antiguo de Tokio, rodeado de cultura y tradición.",
+    "imageUrl": "sensoji.png",
+    "timezone": "Asia/Tokyo"
+  },
+  {
+    "name": "Templo del Cielo",
+    "type": "templo",
+    "country": "China",
+    "description": "Impresionante complejo de templos en Pekín, Patrimonio de la Humanidad.",
+    "imageUrl": "sensoji.png",
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "name": "Angkor Wat",
+    "type": "templo",
+    "country": "Camboya",
+    "description": "Majestuoso complejo de templos antiguos, considerado una maravilla arquitectónica.",
+    "imageUrl": "sensoji.png",
+    "timezone": "Asia/Phnom_Penh"
+  },
+  {
+    "name": "Australia",
+    "type": "país",
+    "country": "Australia",
+    "description": "Tierra de contrastes con ciudades modernas, vida salvaje única y paisajes espectaculares.",
+    "imageUrl": "australia.png",
+    "timezone": "Australia/Sydney"
+  },
+  {
+    "name": "Brasil",
+    "type": "país",
+    "country": "Brasil",
+    "description": "País vibrante famoso por sus playas, carnaval, selva amazónica y cultura rica.",
+    "imageUrl": "copacabana.png",
+    "timezone": "America/Sao_Paulo"
+  },
+  {
+    "name": "Italia",
+    "type": "país",
+    "country": "Italia",
+    "description": "Destino europeo famoso por su historia, arte, gastronomía y paisajes románticos.",
+    "imageUrl": "vinadelmar.png",
+    "timezone": "Europe/Rome"
+  },
+  {
+    "name": "Tailandia",
+    "type": "país",
+    "country": "Tailandia",
+    "description": "País del sudeste asiático conocido por sus playas, templos y cultura vibrante.",
+    "imageUrl": "sensoji.png",
+    "timezone": "Asia/Bangkok"
+  },
+  {
+    "name": "Sydney",
+    "type": "ciudad",
+    "country": "Australia",
+    "description": "Cosmopolita ciudad portuaria con el icónico Opera House y el puente Harbour Bridge.",
+    "imageUrl": "australia.png",
+    "timezone": "Australia/Sydney"
+  },
+  {
+    "name": "Río de Janeiro",
+    "type": "ciudad",
+    "country": "Brasil",
+    "description": "Ciudad maravillosa con el Cristo Redentor, playas espectaculares y carnaval famoso mundial.",
+    "imageUrl": "copacabana.png",
+    "timezone": "America/Sao_Paulo"
+  }
+]

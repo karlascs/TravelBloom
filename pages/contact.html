@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - TravelBloom</title>
+    <link rel="stylesheet" href="../public/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../public/logo.svg" alt="TravelBloom Logo" height="40">
+            <span>TravelBloom</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="travel_recommendation.html">Inicio</a></li>
+            <li><a href="about.html">Sobre Nosotros</a></li>
+            <li><a href="contact.html">Contáctanos</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Sección hero con fondo -->
+    <section class="contact-hero">
+        <div class="hero-overlay">
+            <h1>Contáctanos</h1>
+            <p class="hero-subtitle">¿Listo para tu próxima aventura? ¡Hablemos!</p>
+        </div>
+    </section>
+    
+    <!-- Contenido principal -->
+    <main class="contact">
+        <p>¿Tienes preguntas sobre destinos o necesitas ayuda planificando tu próximo viaje? ¡Estamos aquí para ayudarte! Nuestro equipo de expertos está listo para brindarte las mejores recomendaciones personalizadas.</p>
+        
+        <div class="contact-container">
+            <div class="contact-form-section">
+                <h2>Envíanos un mensaje</h2>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nombre completo:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Asunto:</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Selecciona un tema</option>
+                            <option value="recomendacion">Solicitar recomendación de destino</option>
+                            <option value="informacion">Información general</option>
+                            <option value="soporte">Soporte técnico</option>
+                            <option value="colaboracion">Oportunidades de colaboración</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensaje:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Cuéntanos sobre tu viaje soñado o cualquier pregunta que tengas..." required></textarea>
+                    </div>
+                    
+                    <button type="submit">Enviar Mensaje</button>
+                </form>
+            </div>
+            
+            <div class="contact-info-section">
+                <h2>Información de contacto</h2>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p>info@travelbloom.com</p>
+                        <p>soporte@travelbloom.com</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3>📞 Teléfono</h3>
+                        <p>+56 2 2345 6789</p>
+                        <p>WhatsApp: +56 9 8765 4321</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3>🏢 Oficina</h3>
+                        <p>Av. Providencia 1234</p>
+                        <p>Santiago, Chile</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3>⏰ Horarios</h3>
+                        <p>Lunes a Viernes: 9:00 - 18:00</p>
+                        <p>Sábados: 10:00 - 14:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="../model/model.js"></script>
+    <script src="../view/view.js"></script>
+    <script src="../controller/controller.js"></script>
+</body>
+</html>

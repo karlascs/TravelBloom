@@ -1,0 +1,13 @@
+/*
+Estructura recomendada:
+/model/model.js
+/view/view.js
+/controller/controller.js
+/pages/travel_recommendation.html
+/pages/about.html
+/pages/contact.html
+/public/styles.css
+/public/logo.svg
+/public/travel_recommendation_api.json
+/public/[imágenes]
+*/

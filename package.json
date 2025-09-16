@@ -1,0 +1,19 @@
+{
+  "name": "travelrecommendation",
+  "version": "1.0.0",
+  "description": "Este proyecto es una aplicación web desarrollada con JavaScript, HTML y CSS bajo el patrón MVC. Permite buscar recomendaciones de destinos turísticos (playas, templos, países) y muestra resultados dinámicos con imágenes, descripciones y hora local.",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server . -p 3000",
+    "dev": "live-server --port=3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}

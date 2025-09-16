@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom - Recomendaciones de Viaje</title>
+    <link rel="stylesheet" href="../public/styles.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../public/logo.svg" alt="TravelBloom Logo" height="40">
+            <span>TravelBloom</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="travel_recommendation.html">Inicio</a></li>
+            <li><a href="about.html">Sobre Nosotros</a></li>
+            <li><a href="contact.html">Contáctanos</a></li>
+        </ul>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Buscar destino o palabra clave">
+            <button id="searchBtn">Buscar</button>
+            <button id="resetBtn">Limpiar</button>
+        </div>
+    </nav>
+
+    <!-- Redes sociales verticales -->
+    <div class="social-vertical">
+        <a href="#" title="Twitter"><img src="../public/twitter.svg" alt="Twitter"></a>
+        <a href="#" title="Facebook"><img src="../public/facebook.svg" alt="Facebook"></a>
+        <a href="#" title="Instagram"><img src="../public/instagram.svg" alt="Instagram"></a>
+        <a href="#" title="YouTube"><img src="../public/youtube.svg" alt="YouTube"></a>
+    </div>
+    <!-- Sección principal -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>EXPLORA<br>SUEÑA<br>DESTINO</h1>
+            <p>Fomenta la exploración de territorios desconocidos, abrazando diversas culturas y paisajes, mientras persigues el destino deseado que cautiva el corazón e enciende un sentido de asombro.</p>
+            <button class="book-btn">RESERVAR AHORA</button>
+        </div>
+    </header>
+
+    <!-- Resultados de recomendaciones -->
+    <section id="recommendations" class="recommendations">
+        <!-- Aquí se mostrarán las recomendaciones dinámicamente -->
+    </section>
+
+    <script src="../model/model.js"></script>
+    <script src="../view/view.js"></script>
+    <script src="../controller/controller.js"></script>
+</body>
+</html>
